@@ -1,0 +1,50 @@
+project_name: null
+reader: null
+use_case: null
+desired_reader_action: null
+topic: null
+core_question: null
+working_hypothesis: null # 待研究检验，不等于已证实结论
+core_conclusion: null
+selected_opening: null
+brand_profile: null
+language: zh-CN
+content_as_of: null
+scope: null # full / manuscript / layout / revision / review-only
+interaction:
+  mode: focused # focused / user-delegated / step-by-step-if-requested
+  questions_per_round_max: 3
+  known_answers: []
+  pending_decisions: []
+  decision_log: null # 内部文件相对路径
+research:
+  geography: []
+  languages: [zh, en]
+  time_range: null
+  questions: []
+  preferred_sources: []
+  user_constraints: []
+  research_plan: null
+  source_ledger: null
+  evidence_gaps: []
+product_role: null # 贯穿全文 / 集中章节 / 不涉及；按项目填写
+disclosure_constraints: [] # 仅记录已知的公开边界
+page_budget:
+  body_target: null
+  body_is_fixed: false
+  front_matter: null
+  references: null
+  total: null
+product_share:
+  target: null
+  measure: body_pages
+deliverable_formats: []
+approved_requirements: []
+current_files: []
+authoritative_sources: []
+company_information_source: null
+approved_cover: null
+fonts_available: []
+brand_assets: []
+missing_critical_inputs: []
+adjustable_defaults: []

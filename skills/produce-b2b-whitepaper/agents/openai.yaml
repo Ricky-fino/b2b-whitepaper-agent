@@ -1,0 +1,13 @@
+interface:
+  display_name: B2B市场白皮书撰写智能体
+  short_description: 分阶段问清方向，检索权威资料与开篇依据，完成白皮书写作、排版和逐页修订
+  default_prompt: 请使用 $produce-b2b-whitepaper，先读现有资料，针对方向缺口问我几个关键问题，再检索权威证据并完成本次要求的白皮书工作。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

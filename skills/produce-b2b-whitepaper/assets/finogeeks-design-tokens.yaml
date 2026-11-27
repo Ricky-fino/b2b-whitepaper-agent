@@ -1,0 +1,53 @@
+# V9 内页起点；当前用户要求和品牌资料优先。
+profile: finogeeks-whitepaper-v9
+reference_date: "2026-11-27"
+units: pt
+page:
+  width: 595.276
+  height: 841.89
+  margin_x: 46
+  cover_margin_x: 54
+colors:
+  primary: "#1559FF"
+  heading: "#102C58"
+  body: "#25344A"
+  secondary: "#63728A"
+  rule: "#D8E2F0"
+  panel: "#F0F5FC"
+  accent: "#00B7EF"
+fonts:
+  display: AlimamaShuHeiTi-Bold.ttf
+  regular: AlibabaPuHuiTi_2_55_Regular.ttf
+  medium: AlibabaPuHuiTi_2_65_Medium.ttf
+  semibold: AlibabaPuHuiTi_2_75_SemiBold.ttf
+  bold: AlibabaPuHuiTi_2_85_Bold.ttf
+type:
+  page_title: {size: 23, leading: 32, font: display}
+  lead: {size: 10.7, leading: 18.3, font: regular}
+  section_title: {size: 11.3, font: semibold}
+  body: {size: 10.5, dense_size: 10.2, leading: 18, font: regular}
+  body_fitting_guard: {minimum_size: 9.7, minimum_leading_ratio: 1.48}
+  insight: {size: 10.2, leading: 16, font: semibold}
+  chapter_index: {size: 8.2, font: medium}
+  source_note: {size: 7.1, leading: 10.6, font: regular}
+  footer: {size: 7, font: regular}
+  page_number: {size: 12, font: medium}
+layout:
+  coordinate_origin: top-left
+  title_y: 80
+  body_target_bottom_y: 701
+  insight_y: 721
+  source_note_y: 767
+  footer_rule_y: 793
+  footer_text_y: 806
+  chapter_index_y: 33
+  insight_rule_width: 1.6
+references:
+  number_format: "[1]"
+  superscript_scale: 0.64
+  superscript_rise_ratio: 0.39
+  clickable: true
+assets:
+  logo_color: finogeeks-logo-color-cn.png
+  logo_white: finogeeks-logo-white-cn.png
+  cover_background: finogeeks-cover-background.png
