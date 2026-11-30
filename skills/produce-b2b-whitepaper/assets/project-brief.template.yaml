@@ -3,6 +3,12 @@ reader: null
 use_case: null
 desired_reader_action: null
 topic: null
+topic_boundary:
+  object: null
+  organization_scope: null
+  business_scenarios: []
+  adjacent_topics_not_expanded: []
+content_type: null # research / technical / enterprise-practice / mixed
 core_question: null
 working_hypothesis: null # 待研究检验，不等于已证实结论
 core_conclusion: null
@@ -27,6 +33,7 @@ research:
   research_plan: null
   source_ledger: null
   evidence_gaps: []
+  evidence_roles: [] # current-research / classic-theory / practice-records
 product_role: null # 贯穿全文 / 集中章节 / 不涉及；按项目填写
 disclosure_constraints: [] # 仅记录已知的公开边界
 page_budget:
@@ -35,9 +42,27 @@ page_budget:
   front_matter: null
   references: null
   total: null
+content_budget:
+  chapter_plan: null
+  section_targets: []
+case_share:
+  target: null
+  actual: null
+  included_case_ids: []
+  measure: body_characters # 或 body_pages；一个项目内不混用
+  includes: [body_prose, body_table_text, body_figure_captions]
+  counting_rule: visible_characters_without_whitespace_markup_or_citation_markers
+  excludes: [cover, summary, contents, appendices, references]
 product_share:
   target: null
-  measure: body_pages
+  measure: null # 若单独规定产品介绍占比，避免与案例重复计数
+content_retention:
+  ledger: null
+  source_checked: false
+  final_files_checked: []
+editorial_review:
+  record: null
+  status: not_started
 deliverable_formats: []
 approved_requirements: []
 current_files: []
